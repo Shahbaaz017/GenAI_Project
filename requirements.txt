@@ -1,0 +1,14 @@
+# requirements.txt
+
+streamlit
+python-dotenv
+langchain==0.1.20
+langchain-core==0.1.52
+langchain-community==0.0.38
+langchain-google-genai==1.0.4
+google-generativeai==0.5.4
+pypdf
+python-docx
+langgraph
+
+
